@@ -1,7 +1,7 @@
 # How to create producer using simple-kafka
 To create a kafka producer using simple-kafka is a much easier process, all we need to do is.
 <code>
-* **KafakaProducerService kafkaPropducerService = ProducerFactory.getProducerService();**
+* **KafkaProducerService kafkaPropducerService = ProducerFactory.getProducerService();**
 * **Producer< String > producer = kafkaPropducerService.getProducer();** 
 </code>
 
