@@ -7,13 +7,13 @@ To create a kafka producer using simple-kafka is a much easier process, all we n
 
 In above example we are creating a producer that can send String data based on default configuration as specified by user on jar creation.
 
-## KafakaProducerService
-KafakaProducerService provides services through which we can create a custom producer based on our need as well as we can also send data of any type given we have its encoder and decoder class with us.
+## KafkaProducerService
+KafkaProducerService provides services through which we can create a custom producer based on our need as well as we can also send data of any type given we have its encoder and decoder class with us.
 
-###KafakaProducerService API Info
+###KafkaProducerService API Info
 We have good documentation in our code through which we can easily understand this API as well as anyone can also expand this API as per need.
 
-###KafakaProducerService API Methods to create kafka Producer
+###KafkaProducerService API Methods to create kafka Producer
 1. **Producer< String  > getProducer()** :: creates a kafka producer to send String data to kafka cluster.Producer is configured with the default configuration specified in properties file.
 2. **List< Producer< String > > getProducers(int numOfProducer)** :: Provides a list kafka producer to send String data to kafka cluster.Producer is configured with the default configuration specified in properties file.
 3. **< T > Producer< T > getProducer(Class< ? extends Encoder< T > > clazz)** :: Creates a kafka producer to send data of Type T to kafka cluster.Producer is configured with the default configuration specified in properties file.
